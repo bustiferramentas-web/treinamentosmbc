@@ -1,0 +1,20 @@
+===== 51 `2026-07-16_1515_JP_Treinamento_Landing_Pages.txt`
+1. **Descubra quem tem briefing completo.** As landing pages caem no ClickUp por uma automação, quando o aluno preenche o briefing no RespondeApp. Faça **só quem está no ClickUp**. Quem começou e não terminou o briefing não chega até você.
+2. ⚠️ **Antes de produzir, confira no Chatwoot se você já entregou.** Busque a pessoa pelo nome e pelo DDD. Sem conversa de entrega, você segue. Isso evita refazer uma página que já foi entregue.
+3. **No RespondeApp:** abra o briefing da pessoa, copie o nome dela, use *imprimir → salvar como PDF* e salve numa **pasta com o nome do aluno**. Baixe também o que ele mandou (logo, fotos). Tudo vai para a mesma pasta.
+   - ⭐ **Por que a pasta:** você prepara várias de uma vez. Enquanto uma gera, você já monta a pasta da próxima. A Patrícia faz umas 20 minutos para o lote inteiro.
+4. **A skill "gerador de prompt da LP dos calculistas"** (no Claude da MBC, ativada pelo comando `/gerador-prompt-lp-calculista` ou por um pedido como "monta o prompt da landing page do calculista"):
+   - Ela recebe o briefing e devolve **dois blocos**: o **prompt completo** e um **mapa de variáveis**.
+   - ⚠️ **Use só o primeiro (o prompt).** O mapa de variáveis é o que ela extraiu do briefing e não é necessário. Cuidado para não copiar o bloco errado ao descer a tela.
+   - O prompt já traz: arquitetura da página, cópia completa, variações de título, sugestões visuais e *tokens* de design.
+   - A skill **não inventa números**: todo dado de resultado vem com a fonte marc
+
+===== 193 `2026-09-16_1845_Daily_Produto_CS.txt`
+- **Como funciona:** o **briefing** do aluno gera um **prompt pronto**. Quem atende:
+  1. Abre o briefing do aluno no sistema de gestão.
+  2. **Copia o prompt**.
+  3. **Cola o link** e clica em **"Enviar para o aluno"**: sai a **mensagem padrão** que o time já mandava.
+  4. A **demanda é criada sozinha no ClickUp** e **chega para cada pessoa da equipe** (há uma automação que cria a tarefa para cada um). **Não precisa ficar olhando o sistema:** a tarefa chega no ClickUp.
+- **Prazo:** ela pôs **cinco dias úteis**, com folga para mudar o prazo para mais um ou dois dias.
+- ⚠️ **Confira se o envio saiu.** Ela mesma diz: "não confia 100%": o envio teve problema (**API errada**, depois corrigida) e o prompt chegou a **não aparecer** uma vez; ela pediu ao Claude para verificar.
+- *(A transcrição não deixa claro **qual link** se cola; é o link que acompanha a mensagem ao aluno.)*

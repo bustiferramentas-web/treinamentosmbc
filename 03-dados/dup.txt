@@ -1,0 +1,180 @@
+0.35  #76 (2026-07-27, None) | #106 (2026-08-06, None)
+    A: Disparo em massa de WhatsApp com a ferramenta de disparo
+    B: Disparo em massa no WhatsApp: ritmo de envio e quando usar a API oficial
+0.32  #96 (2026-08-03, None) | #189 (2026-09-15, jorge-penna)
+    A: Aluno desempregado quer cancelar compra pela TMB: o contrato é com a TMB
+    B: Aluno da Pós quer cancelar: pode, com multa, e você manda o termo de adesão
+0.30  #189 (2026-09-15, jorge-penna) | #230 (2026-09-28, jorge-penna)
+    A: Aluno da Pós quer cancelar: pode, com multa, e você manda o termo de adesão
+    B: Cancelamento de aluno do Jorge que não é advogado: pode cancelar
+0.30  #180 (2026-09-08, glay-souza) | #181 (2026-09-08, glay-souza)
+    A: Atendimento comercial da live da Glay: etapas do pipeline, status e objeções
+    B: CRM da live: mostre os campos Status etapas e Objeção e use o link de pagamento com UTM
+0.30  #190 (2026-09-21, jorge-penna) | #230 (2026-09-28, jorge-penna)
+    A: Cancelamento da Pós com multa: documento de destrato e link de pagamento
+    B: Cancelamento de aluno do Jorge que não é advogado: pode cancelar
+0.29  #65 (2026-07-21, None) | #248 (2026-10-05, None)
+    A: Aluno questiona a nota fiscal dividida em duas: pergunte à contabilidade
+    B: Cliente reclama da nota fiscal (venda no lugar de serviço): fale com a Ju
+0.29  #53 (2026-07-15, jorge-penna) | #79 (2026-07-27, jorge-penna)
+    A: "Não vejo meu progresso": entre na conta do aluno em janela anônima
+    B: Aluna com progresso zerado: confira se ela tem dois e-mails
+0.29  #145 (2026-08-24, jorge-penna) | #174 (2026-09-08, jorge-penna)
+    A: Suporte com dois números: o chip normal para chamar e a API oficial para receber
+    B: Chip do suporte fora do ar: atenda pela API oficial com mensagem pronta
+0.29  #162 (2026-08-28, None) | #208 (2026-09-10, None)
+    A: Ver quanto cada projeto gastou na OpenAI para repassar ao financeiro
+    B: Créditos de IA: mantenha a recarga automática ligada
+0.28  #103 (2026-08-04, None) | #153 (2026-08-25, None)
+    A: Editar o app do Lovable pelo Claude Code: baixar o código, pedir em linguagem natural e publicar
+    B: Criar o projeto vazio no Lovable, ligar o GitHub e deixar o Claude Code construir
+0.28  #51 (2026-07-16, jorge-penna) | #193 (2026-09-16, jorge-penna)
+    A: Do briefing ao prompt-mestre da landing page do calculista
+    B: Briefing da landing page: copie o prompt, envie ao aluno e a demanda cai no ClickUp
+0.28  #189 (2026-09-15, jorge-penna) | #190 (2026-09-21, jorge-penna)
+    A: Aluno da Pós quer cancelar: pode, com multa, e você manda o termo de adesão
+    B: Cancelamento da Pós com multa: documento de destrato e link de pagamento
+0.27  #60 (2026-07-20, jorge-penna) | #80 (2026-07-28, None)
+    A: Respostas rápidas de CS: certificado, vencimento da Pós e preço Guru × TMB *(opcional)*
+    B: Respostas rápidas de CS II: prorrogação, briefing errado e bônus da imersão *(opcional)*
+0.27  #87 (2026-07-29, jorge-penna) | #88 (2026-07-29, jorge-penna)
+    A: Desafio de prospecção: duplicar o formulário no RespondeApp e refazer as integrações
+    B: Desafio de prospecção: criar a pasta no Drive e trocar no n8n
+0.27  #114 (2026-08-05, monica-costa) | #115 (2026-08-10, monica-costa)
+    A: Plataforma de bônus de outro projeto: token da Curseduca, sessão do WAHA e IDs dos grupos
+    B: Importar os fluxos de bônus no n8n e ligar na automação de compra aprovada da Full Funnel
+0.27  #107 (2026-08-06, None) | #133 (2026-08-14, charles-franca)
+    A: Bônus dos ganhadores do evento: fluxo semi-manual com planilha, prints do Canva e Claude
+    B: Bônus dos ganhadores do Charles: disparador de mensagem com as planilhas e CSV para importar no Curseduca
+0.26  #216 (2026-09-25, monica-costa) | #235 (2026-09-23, monica-costa)
+    A: Preço, condição de sábado, agendamento de pagamento e bônus do Exprev
+    B: Exprev 2.0 na área de membros: De-Para e o que sai da formação
+0.26  #71 (2026-07-23, None) | #207 (2026-09-11, None)
+    A: Full Funnel: modelos de e-mail, teste e onde ver os envios
+    B: Criar um e-mail pelo HTML no Full Funnel: Ctrl+A, limpe e cole
+0.25  #115 (2026-08-10, monica-costa) | #119 (2026-08-11, None)
+    A: Importar os fluxos de bônus no n8n e ligar na automação de compra aprovada da Full Funnel
+    B: Reporte diário: criar o grupo, pegar o ID pelo Chatwoot e importar os dois fluxos no n8n
+0.25  #129 (2026-08-13, jorge-penna) | #195 (2026-09-16, charles-franca)
+    A: Módulo que só abre depois de um prazo: libere pela liberação imediata e passe o link
+    B: Liberar um produto para um único aluno na Curseduca: membros, produtos matriculados
+0.25  #213 (2026-09-25, monica-costa) | #214 (2026-09-25, monica-costa)
+    A: A dor do advogado previdenciário e a promessa da Formação Exprev 2.0
+    B: Os pilares da Formação Exprev 2.0: cada dor tem uma solução no produto
+0.25  #51 (2026-07-16, jorge-penna) | #52 (2026-07-16, jorge-penna)
+    A: Do briefing ao prompt-mestre da landing page do calculista
+    B: Gerar, revisar e publicar a landing page no V0 e entregar ao aluno
+0.24  #79 (2026-07-27, jorge-penna) | #167 (2026-09-09, None)
+    A: Aluna com progresso zerado: confira se ela tem dois e-mails
+    B: Compra com um e-mail e acesso em outro: confira Hubla, Chatwoot e Curseduca e pergunte qual e-mail usar
+0.24  #70 (2026-07-23, None) | #106 (2026-08-06, None)
+    A: Full Funnel: contatos, tags e ações em massa
+    B: Disparo em massa no WhatsApp: ritmo de envio e quando usar a API oficial
+0.24  #70 (2026-07-23, None) | #76 (2026-07-27, None)
+    A: Full Funnel: contatos, tags e ações em massa
+    B: Disparo em massa de WhatsApp com a ferramenta de disparo
+0.24  #218 (2026-09-25, monica-costa) | #219 (2026-09-28, monica-costa)
+    A: Revisão dos comentários do webinário gravado na HotWeb: como fazer, passo a passo
+    B: Revisão de comentários: as pegadinhas que já aconteceram
+0.24  #61 (2026-07-21, monica-costa) | #212 (2026-09-23, monica-costa)
+    A: Apresentação do projeto Mônica (EPROC)
+    B: Produtos da Mônica e como o aluno do Eproc recebe o acesso
+0.24  #166 (2026-09-02, jorge-penna) | #192 (2026-09-15, None)
+    A: Bônus do ranking por API oficial: uma tag por faixa e o aviso do número automático
+    B: Troca do número de suporte: onde alterar para não sair mensagem com o número errado
+0.24  #118 (2026-08-11, None) | #119 (2026-08-11, None)
+    A: Reporte diário das conversas do comercial: a arquitetura que o Claude propõe e o que ele precisa
+    B: Reporte diário: criar o grupo, pegar o ID pelo Chatwoot e importar os dois fluxos no n8n
+0.24  #119 (2026-08-11, None) | #120 (2026-08-11, None)
+    A: Reporte diário: criar o grupo, pegar o ID pelo Chatwoot e importar os dois fluxos no n8n
+    B: Reporte diário: credencial geral do WAHA, teste do relatório e filtro de newsletter
+0.23  #106 (2026-08-06, None) | #188 (2026-09-10, jorge-penna)
+    A: Disparo em massa no WhatsApp: ritmo de envio e quando usar a API oficial
+    B: Disparador de bônus com API oficial: escolha o template ou crie um novo
+0.23  #68 (2026-07-22, None) | #229 (2026-09-23, None)
+    A: Criar produto na Curseduca: conecte o grupo de acesso e adicione na área de membros
+    B: Produto novo na Curseduca: marque a área de membros no grupo de acesso
+0.23  #174 (2026-09-08, jorge-penna) | #192 (2026-09-15, None)
+    A: Chip do suporte fora do ar: atenda pela API oficial com mensagem pronta
+    B: Troca do número de suporte: onde alterar para não sair mensagem com o número errado
+0.22  #166 (2026-09-02, jorge-penna) | #188 (2026-09-10, jorge-penna)
+    A: Bônus do ranking por API oficial: uma tag por faixa e o aviso do número automático
+    B: Disparador de bônus com API oficial: escolha o template ou crie um novo
+0.22  #66 (2026-07-22, None) | #151 (2026-08-25, charles-franca)
+    A: Aluno quer trocar o cartão da assinatura: link na Guru
+    B: Aluno do Métrium com cartão recusado e ciclo errado: leve ao grupo Dúvidas Métrium
+0.22  #74 (2026-07-23, dr-ismael) | #122 (2026-08-11, dr-ismael)
+    A: Projeto Dr. Ismael: a estrutura da nova oferta (consultoria, trilha e combo)
+    B: Onboarding do Dr. Ismael: o que o comercial apresenta na reunião (rascunho)
+0.22  #86 (2026-07-29, jorge-penna) | #89 (2026-07-29, jorge-penna)
+    A: Preparar o desafio de prospecção: o que atualizar na apresentação
+    B: Desafio de prospecção: ranking quinzenal e ajustes pendentes na automação
+0.22  #116 (2026-08-07, jorge-penna) | #189 (2026-09-15, jorge-penna)
+    A: Cancelamento nos primeiros 7 dias: oferta de reversão, termo de adesão e checagem do onboarding
+    B: Aluno da Pós quer cancelar: pode, com multa, e você manda o termo de adesão
+0.21  #212 (2026-09-23, monica-costa) | #235 (2026-09-23, monica-costa)
+    A: Produtos da Mônica e como o aluno do Eproc recebe o acesso
+    B: Exprev 2.0 na área de membros: De-Para e o que sai da formação
+0.21  #85 (2026-07-29, jorge-penna) | #87 (2026-07-29, jorge-penna)
+    A: Preparar a nova edição do desafio Rumo ao Ouro: datas, grupo e links
+    B: Desafio de prospecção: duplicar o formulário no RespondeApp e refazer as integrações
+0.21  #88 (2026-07-29, jorge-penna) | #89 (2026-07-29, jorge-penna)
+    A: Desafio de prospecção: criar a pasta no Drive e trocar no n8n
+    B: Desafio de prospecção: ranking quinzenal e ajustes pendentes na automação
+0.21  #96 (2026-08-03, None) | #136 (2026-08-19, None)
+    A: Aluno desempregado quer cancelar compra pela TMB: o contrato é com a TMB
+    B: Pedido de boleto, segunda via ou pagamento pela TMB: mande o link da TMB
+0.21  #128 (2026-08-13, jorge-penna) | #134 (2026-08-18, jorge-penna)
+    A: Módulo aparece com cadeado mas o aluno tem acesso: peça para clicar mesmo assim
+    B: Aluno não consegue entrar no Oráculo: o link vale um clique, peça um novo e só ele clica
+0.21  #62 (2026-07-21, glay-souza) | #196 (2026-09-17, glay-souza)
+    A: Subir alunas de uma planilha da TMB da Glay *(opcional)*
+    B: Migrar alunas para a Hubla: ela não deixa definir a expiração por aluno
+0.21  #106 (2026-08-06, None) | #166 (2026-09-02, jorge-penna)
+    A: Disparo em massa no WhatsApp: ritmo de envio e quando usar a API oficial
+    B: Bônus do ranking por API oficial: uma tag por faixa e o aviso do número automático
+0.21  #118 (2026-08-11, None) | #120 (2026-08-11, None)
+    A: Reporte diário das conversas do comercial: a arquitetura que o Claude propõe e o que ele precisa
+    B: Reporte diário: credencial geral do WAHA, teste do relatório e filtro de newsletter
+0.21  #66 (2026-07-22, None) | #104 (2026-08-05, jorge-penna)
+    A: Aluno quer trocar o cartão da assinatura: link na Guru
+    B: Aluna trocou o cartão da Pós e a Guru não achou o pagamento: peça novo link ao Breno
+0.21  #198 (2026-09-17, monica-costa) | #212 (2026-09-23, monica-costa)
+    A: Webinário diário da Mônica: quem comprou a imersão recebe confirmação, sem prometer a data errada
+    B: Produtos da Mônica e como o aluno do Eproc recebe o acesso
+0.21  #83 (2026-07-29, jorge-penna) | #84 (2026-07-29, jorge-penna)
+    A: Desafios do Jorge: como funcionam o Rumo ao Ouro, a pontuação e os planos
+    B: Desafio Rumo ao Ouro: a automação do n8n que parabeniza por nível e o filtro Pós × Ordem
+0.21  #52 (2026-07-16, jorge-penna) | #193 (2026-09-16, jorge-penna)
+    A: Gerar, revisar e publicar a landing page no V0 e entregar ao aluno
+    B: Briefing da landing page: copie o prompt, envie ao aluno e a demanda cai no ClickUp
+0.20  #106 (2026-08-06, None) | #130 (2026-08-13, None)
+    A: Disparo em massa no WhatsApp: ritmo de envio e quando usar a API oficial
+    B: Disparo pela API oficial com botão: crie a automação da resposta do botão
+0.20  #67 (2026-07-22, None) | #173 (2026-09-08, None)
+    A: Reembolso fora do prazo da Guru: peça o pagamento ao financeiro
+    B: Reembolso feito e a aluna diz que não recebeu: confira, explique o prazo do cartão e mande o comprovante
+0.20  #130 (2026-08-13, None) | #188 (2026-09-10, jorge-penna)
+    A: Disparo pela API oficial com botão: crie a automação da resposta do botão
+    B: Disparador de bônus com API oficial: escolha o template ou crie um novo
+0.20  #240 (2026-10-01, jorge-penna) | #253 (2026-10-06, jorge-penna)
+    A: Sistema do Jorge: não integre com plataformas de terceiros dele até fechar o contrato
+    B: Funções com IA do sistema do Jorge: cobrar por crédito próprio e liberar "em breve"
+0.20  #121 (2026-08-11, None) | #124 (2026-08-11, jorge-penna)
+    A: Conversa do Claude cheia: peça uma skill com tudo o que foi feito e continue em outro chat
+    B: Ranking semanal do desafio: exporte o chat do grupo, peça ao Claude e salve como skill
+0.20  #108 (2026-08-06, charles-franca) | #154 (2026-08-26, charles-franca)
+    A: Contestação de cancelamento: baixe o termo de aceite do aluno no painel do ACP
+    B: Aluno do ACP vê só o vídeo na trilha: ache a trilha dele pelo painel do onboarding
+0.20  #70 (2026-07-23, None) | #130 (2026-08-13, None)
+    A: Full Funnel: contatos, tags e ações em massa
+    B: Disparo pela API oficial com botão: crie a automação da resposta do botão
+0.20  #70 (2026-07-23, None) | #166 (2026-09-02, jorge-penna)
+    A: Full Funnel: contatos, tags e ações em massa
+    B: Bônus do ranking por API oficial: uma tag por faixa e o aviso do número automático
+0.20  #102 (2026-08-04, jorge-penna) | #169 (2026-09-09, None)
+    A: Plataforma de bônus: como investigar quando o aluno não aparece para liberar
+    B: Erro ao enviar bônus: vá ao n8n, veja as execuções e confira a automação importada
+0.20  #102 (2026-08-04, jorge-penna) | #115 (2026-08-10, monica-costa)
+    A: Plataforma de bônus: como investigar quando o aluno não aparece para liberar
+    B: Importar os fluxos de bônus no n8n e ligar na automação de compra aprovada da Full Funnel

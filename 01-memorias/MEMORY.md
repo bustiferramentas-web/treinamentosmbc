@@ -1,0 +1,5 @@
+- [Sales Bud: acesso e extração](salesbud-acesso-e-extracao.md) — API da transcrição, bloqueios e contornos
+- [Tasks sem citar a Patrícia](feedback_tasks-sem-citar-patricia.md) — texto impessoal nas descrições de tasks
+- [Progresso calls → treinamentos](calls-para-treinamento-progresso.md) — lote 1 (51–64) feito, próximo lote e IDs
+- [Grupos Waid do ACP 360](acp360-grupos-waid-renovacao.md) — grupos 1/10/25/27/28 = ACP, 10/27/28 vitalício, 15 = renovou
+- [Conferência de treinamentos](feedback_conferencia-de-treinamentos.md) — cada lote novo é cruzado com os anteriores (repetido, atualiza, conflito)

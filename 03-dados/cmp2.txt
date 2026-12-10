@@ -1,0 +1,58 @@
+=====51 | Do briefing ao prompt-mestre da landing page do calculista | True | `2026-07-16_1515_JP_Treinamento_Landing_Pages.txt`
+CORTE: **00:59 → 12:11** · de *"Primeiramente, a gente vai no responde app"* → até *"Aí eu seleciono tudo. Carrego e vim. Só isso."*
+CONTEUDO:
+1. **Descubra quem tem briefing completo.** As landing pages caem no ClickUp por uma automação, quando o aluno preenche o briefing no RespondeApp. Faça **só quem está no ClickUp**. Quem começou e não terminou o briefing não chega até você.
+2. ⚠️ **Antes de produzir, confira no Chatwoot se você já entregou.** Busque a pessoa pelo nome e pelo DDD. Sem conversa de entrega, você segue. Isso evita refazer uma página que já foi entregue.
+3. **No RespondeApp:** abra o briefing da pessoa, copie o nome dela, use *imprimir → salvar como PDF* e salve numa **pasta com o nome do aluno**. Baixe também o que ele mandou (logo, fotos). Tudo vai para a mesma pasta.
+   - ⭐ **Por que a pasta:** você prepara várias de uma vez. Enquanto uma gera, você já monta a pasta da próxima. A Patrícia faz umas 20 minutos para o lote inteiro.
+4. **A skill "gerador de prompt da LP dos calculistas"** (no Claude da MBC, ativada pelo comando `/gerador-prompt-lp-calculista` ou por um pedido como "monta o prompt da landing page do calculista"):
+   - Ela recebe o briefing e devolve **dois blocos**: o **prompt completo** e um **mapa de variáveis**.
+   - ⚠️ **Use só o primeiro (o prompt).** O mapa de variáveis é o que ela extraiu do briefing e não é necessário. Cuidado para não copiar o bloco errado ao descer a tela.
+   - O prompt já traz: arquitetura da página, cópia completa, variações de título, sugestões visuais e *tokens* de design.
+   - A skill **não inventa números**: todo dado de resultado vem com a fonte marcada. Se o aluno não informou resultados no briefing, ela **deixa em branco**, assim como depoimentos.
+   - A identidade visual vem do briefing. Ela nunca copia a paleta de um site de referência.
+   - Ela faz uma **revisão ortográfica em português** (no início havia muito erro).
+   - ⭐ **Anexe a logo:** é isso que permite gerar o favicon da página.
+5. **Como acionar:** abra um chat no Claude, selecione a skill, **carregue todos os arquivos da pasta do aluno** e envie. Abra **um chat por aluno** e dispare vários em paralelo.
+
+**Por que existe a skill:** antes a Patrícia fazia isso num chat longo no GPT, que travava e dava resposta ruim. Depois, num agente no GPT, que melhorou. A skill no Claude deu o resultado mais consistente. Cada página sai única, mas dentro do mesmo padrão (apresentação, serviço, prazo, contato).
+
+**Continua em:** Treinamento 52.
+EXTRAS: **Intro opcional (0:55):** a gravação começa no meio de uma frase, em 00:00–00:55. Ali a Patrícia explica por que 20 compras não viram 20 landing pages (metade não preenche o briefing). Serve de contexto, mas exige cortar o começo truncado.
+
+=====52 | Gerar, revisar e publicar a landing page no V0 e entregar ao aluno | True | `2026-07-16_1515_JP_Treinamento_Landing_Pages.txt`
+CORTE: **12:11 → 38:13**, **com um buraco a tirar na edição: 22:58 → 23:51**
+CONTEUDO:
+1. **Cole o prompt no V0 e suba os arquivos do aluno** (briefing, logo). Mesmo o prompt já estando completo, suba tudo. Abra uma conversa por aluno.
+2. **Gere várias de uma vez.** Cada geração leva cerca de 5 minutos. Use esse tempo para preparar a pasta e o prompt do próximo aluno. O V0 avisa com um som quando termina.
+3. **Quanto custa:** cerca de **US$ 3 por landing page** no V0. A conta recarrega US$ 20 por mês e costuma dar para todas. Existem US$ 2 diários de bônus, que **expiram em 24 horas**: se não usar, perde. Se o crédito do Claude acabar, o V0 é o plano B. Se o V0 também acabar, use os 5 créditos diários do Lovable.
+4. **Revise a página antes de publicar:**
+   - O favicon é gerado sozinho a partir da logo. Às vezes não vem, às vezes vem com fundo.
+   - ⚠️ **Botões "Solicitar orçamento" às vezes saem com a mesma cor do fundo** e não dá para ler. Teste cada botão. Ele deve rolar até a seção de contato, e "Falar no WhatsApp" deve abrir o WhatsApp do aluno.
+   - Se a logo do aluno tem fundo, peça ao ChatGPT: **"Retire o fundo dessa logo"**. Você também pode usar um site de remover fundo de imagem. Depois troque a logo e o favicon no V0. Isso leva um minuto e faz muita diferença para o aluno.
+   - Cada página sai diferente da outra (cores parecidas, mas estrutura, textos e detalhes distintos). Dê uma olhada para ver se ficou coerente.
+5. **Publique** e **personalize o domínio** com o nome do aluno. Use o nome com a profissão ("Sérgio Manoel Calculista"), e não "cálculos trabalhistas", porque muitos fazem vários tipos de cálculo. Em caso de dúvida, pergunte o nome da empresa.
+   - ⚠️ **Toda vez que você alterar a página, precisa publicar de novo.** O V0 mostra o botão "publicar" para atualizar. Se esquecer, a versão antiga continua no ar.
+6. **Entregue pelo Chatwoot:** busque o aluno (pelo DDD e pelo nome), abra "enviar mensagem" pelo canal de suporte e use o atalho **`/site`**. Ajuste o nome e envie: *"segue a primeira versão do seu site, você tem direito a uma rodada de alterações"*. Prefira abrir a mensagem enviada para conferir.
+7. **Regra da rodada de alterações:**
+   - O prazo combinado é **até 7 dias** a partir do briefing. Quando o caso é urgente, dê prazo para o dia seguinte.
+   - **Uma única rodada de alterações.** É o que torna esse bônus viável. A exceção é erro nosso.
+   - Peça que as alterações cheguem em **Docs ou PDF**. Já vieram em Notion e em mensagem, e dificulta. Com PDF, você só faz upload no V0, sem precisar escrever prompt no Claude.
+   - Quando o aluno responde com alterações, a **Mariana sobe uma demanda no ClickUp** ("alterar o site de fulano"). Você pega a conversa e o PDF, altera, republica e responde avisando.
+8. ⭐ **Quando você pega uma tarefa nova, entregue o trabalho completo.** Quem fez a página também envia o link ao aluno. Não deixe para a Mariana enviar.
+
+**Complemento:** personalizar o domínio fica para um treinamento próprio (a Patrícia diz que vai mostrar quando alguém pedir). Os acessos do RespondeApp estão no Arsenal.
+EXTRAS: 
+
+=====193 | Briefing da landing page: copie o prompt, envie ao aluno e a demanda cai no ClickUp | True | `2026-09-16_1845_Daily_Produto_CS.txt`
+CORTE: D16 00:13 → 01:48
+CONTEUDO:
+- **Como funciona:** o **briefing** do aluno gera um **prompt pronto**. Quem atende:
+  1. Abre o briefing do aluno no sistema de gestão.
+  2. **Copia o prompt**.
+  3. **Cola o link** e clica em **"Enviar para o aluno"**: sai a **mensagem padrão** que o time já mandava.
+  4. A **demanda é criada sozinha no ClickUp** e **chega para cada pessoa da equipe** (há uma automação que cria a tarefa para cada um). **Não precisa ficar olhando o sistema:** a tarefa chega no ClickUp.
+- **Prazo:** ela pôs **cinco dias úteis**, com folga para mudar o prazo para mais um ou dois dias.
+- ⚠️ **Confira se o envio saiu.** Ela mesma diz: "não confia 100%": o envio teve problema (**API errada**, depois corrigida) e o prompt chegou a **não aparecer** uma vez; ela pediu ao Claude para verificar.
+- *(A transcrição não deixa claro **qual link** se cola; é o link que acompanha a mensagem ao aluno.)*
+EXTRAS: 

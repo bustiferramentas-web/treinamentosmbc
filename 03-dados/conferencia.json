@@ -1,0 +1,140 @@
+[
+ {
+  "a": 51,
+  "b": 193,
+  "tipo": "atualiza",
+  "txt": "O 193 (set/2026) mostra o fluxo novo: o briefing já gera o prompt pronto e o envio ao aluno é um botão. Podem estar obsoletos no 51: baixar o PDF do RespondeApp e rodar a skill de prompt. Confirmar com a Patrícia antes de aprovar."
+ },
+ {
+  "a": 52,
+  "b": 193,
+  "tipo": "atualiza",
+  "txt": "O 193 (set/2026) troca o passo de entrega: botão \"Enviar para o aluno\" no lugar do atalho /site no Chatwoot. O restante do 52 (V0, revisão, domínio, rodada de alterações) segue valendo."
+ },
+ {
+  "a": 51,
+  "b": 52,
+  "tipo": "compl",
+  "txt": "O 52 continua o 51 (mesma call): um depende do outro. Se for criar o treinamento único, funda os dois."
+ },
+ {
+  "a": 96,
+  "b": 189,
+  "tipo": "conflito",
+  "txt": "O 96 (ago) diz que quem comprou pela TMB não pode cancelar. O 189 (set) diz que a Pós pode cancelar pagando multa. A regra mudou: o 96 pode estar desatualizado ou valer só para a Ordem. Conferir antes de subir."
+ },
+ {
+  "a": 189,
+  "b": 190,
+  "tipo": "compl",
+  "txt": "O 190 (21–22/09) fecha o 189: documento de destrato, pagamento por Pix ou link e cancelamento das parcelas. Vale juntar os dois em uma aula só."
+ },
+ {
+  "a": 189,
+  "b": 230,
+  "tipo": "compl",
+  "txt": "O 230 é exceção (aluna que não é advogada); a regra geral continua no 189/190."
+ },
+ {
+  "a": 116,
+  "b": 189,
+  "tipo": "compl",
+  "txt": "O 116 (ago) traz o termo de adesão e a reversão nos primeiros 7 dias; o 189 aplica depois dos 7 dias. Complementares."
+ },
+ {
+  "a": 76,
+  "b": 106,
+  "tipo": "compl",
+  "txt": "O 106 (ago) acrescenta o ritmo de envio e quando usar a API oficial ao passo a passo do 76. Considerar fundir em uma aula."
+ },
+ {
+  "a": 65,
+  "b": 248,
+  "tipo": "conflito",
+  "txt": "O 65 manda procurar a contabilidade e dizer que é da \"Busti\"; o 248 manda falar com a Ju. Confirmar quem resolve nota fiscal hoje e se o nome \"Busti\" ainda vale."
+ },
+ {
+  "a": 53,
+  "b": 79,
+  "tipo": "compl",
+  "txt": "Casos diferentes do mesmo tema (progresso). O 53 ensina a ver a tela do aluno; o 79 é a causa de dois e-mails."
+ },
+ {
+  "a": 79,
+  "b": 167,
+  "tipo": "dup",
+  "txt": "O 167 (set) generaliza o 79: compra com um e-mail e acesso em outro. Boa parte do 79 está contida no 167. Considerar manter só o 167 ou fundir."
+ },
+ {
+  "a": 145,
+  "b": 174,
+  "tipo": "atualiza",
+  "txt": "O 145 (ago) propõe dois números ou API oficial; o 174 (set) é o plano que foi aplicado. Revisar se o 145 ainda é o plano vigente."
+ },
+ {
+  "a": 174,
+  "b": 192,
+  "tipo": "compl",
+  "txt": "O 192 (set) ensina onde trocar o número de suporte; complementa o 174."
+ },
+ {
+  "a": 118,
+  "b": 120,
+  "tipo": "conflito",
+  "txt": "O 118 fala em relatório às 19h; o 120 diz que o horário final ficou 18h, a pedido do comercial. O 118 traz uma arquitetura que não foi escolhida: pouco valor como aula."
+ },
+ {
+  "a": 119,
+  "b": 120,
+  "tipo": "compl",
+  "txt": "Partes 2 e 3 da mesma sequência (reporte diário). Considerar uma aula só."
+ },
+ {
+  "a": 213,
+  "b": 214,
+  "tipo": "compl",
+  "txt": "O 214 resume as dores do 213 em pilares. Considerar uma aula só, com o mapa dor → pilar."
+ },
+ {
+  "a": 216,
+  "b": 235,
+  "tipo": "erro",
+  "txt": "O 216 tem números de preço confusos na transcrição (12x R$ 299, 12x R$ 197, R$ 1.997 à vista, R$ 7.685). Confirmar na Guru antes de aprovar. O 235 traz os bônus e o que sai da formação."
+ },
+ {
+  "a": 68,
+  "b": 229,
+  "tipo": "dup",
+  "txt": "O 229 (set) repete a regra do 68 (jul): marcar a área de membros e ligar o grupo de acesso ao produto. O 68 é mais completo; o 229 pode ser descartado ou fundido."
+ },
+ {
+  "a": 71,
+  "b": 207,
+  "tipo": "dup",
+  "txt": "O 207 (set) repete o passo \"Ctrl+A, limpe e cole o HTML\" do 71 (jul). O 71 é mais completo, com teste e onde ver os envios. O 207 pode ser descartado."
+ },
+ {
+  "a": 107,
+  "b": 133,
+  "tipo": "atualiza",
+  "txt": "O 133 (ago) usa o disparador com CSV para a Curseduca; o 107 é o fluxo semi-manual com planilha e Canva. Se o processo mudou, o 107 está desatualizado."
+ },
+ {
+  "a": 129,
+  "b": 195,
+  "tipo": "dup",
+  "txt": "Os dois ensinam a liberar acesso a um aluno na Curseduca. O 195 (set) é o mais recente. Conferir se o 129 acrescenta algo."
+ },
+ {
+  "a": 85,
+  "b": 87,
+  "tipo": "compl",
+  "txt": "Série do desafio de prospecção (85 a 89). Considerar uma trilha única."
+ },
+ {
+  "a": 180,
+  "b": 181,
+  "tipo": "compl",
+  "txt": "Mesma call da live da Glay: pipeline e CRM. Considerar uma aula só."
+ }
+]
