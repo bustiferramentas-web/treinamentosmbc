@@ -219,7 +219,7 @@
 
 **Conferência com o que já existe**
 - **36–38 (Chatwoot: contas, agentes e configurações) e 119 (reporte diário com o ID do grupo pelo Chatwoot):** **Complementam**; nenhum cria contatos automaticamente.
-- **30 (integrar um produto novo com a área de membros):** esse treinamento manda configurar o **webhook por produto**; o 261 é a alternativa **sem webhook por produto** (via grupos da Curseduca). **Possível conflito de método**: **confirmar com a Patrícia** se o webhook deixa de ser necessário depois que o fluxo estiver pronto.
+- **30 (integrar um produto novo com a área de membros):** esse treinamento manda configurar o **webhook por produto**; o 261 é a alternativa **sem webhook por produto** (via grupos da Curseduca). **Resolvido pela Patrícia:** a MBC está **migrando de webhook para API**, então o 261 é o caminho novo e o **30 fica como possivelmente desatualizado** (marcar no 30 que o webhook por produto vale só enquanto a migração não termina; não apagar).
 - **25 e 26 (panorama e manutenção das automações no n8n com o Claude):** **Complementam**. Cite o "Veja também".
 - **12 (cadastro de alunos em lote no Curseduca):** não repete; é o caminho inverso.
 - **Dado a confirmar:** o nome do prefixo do cabeçalho da Full Funnel; "assinal" = Asana?; a transcrição chama a Curseduca de "Curso Educa" e diz que **hoje o nome é Waid** (Patrícia: "a gente ainda não se adaptou"). **Manter "Curseduca" nos textos, como no Arsenal.**
@@ -320,7 +320,7 @@ O Fireflies guarda o vídeo da reunião, mas o link é **assinado e temporário*
 ## Fechamento do lote
 - **Saíram:** 259, 260, 261.
 - **Não renderam (de propósito):** Validação e Pendências do Catálogo e Onboarding e Automação Operacional (você tirou); dailies, mentorias, monitoria, rodada de networking e reuniões de Confê com mentoras. O 2º "Liberador de Bônus Unificado" (16/12 14h17) é depuração (credencial, servidor offline); **não ensina**.
-- **Conflitos abertos:** (1) **170 × 259**, cupom de 100% × oferta de R$ 1/100% na Guru no bônus de sorteio; (2) **30 × 261**, webhook por produto × grupos da Curseduca.
+- **Conflito aberto:** (1) **170 × 259**, cupom de 100% × oferta de R$ 1/100% na Guru no bônus de sorteio; (2) ~~30 × 261~~ resolvido: webhook → API é a direção; o 30 vira "possivelmente desatualizado".
 - **Atualizações:** 259 substitui o **112**, absorve o **251**, deixa o **39** e a aba de webhook do **102** possivelmente obsoletos quando a API entrar.
 - **Dados a confirmar:** código da gestão do liberador; prefixo do cabeçalho da Full Funnel; "Data Crazy"; R$ 79/disparador; onde fica o texto da mensagem do bônus.
 - **Cuidados de edição:** não mostrar tokens, códigos de acesso nem senhas que aparecem em tela e foram ditos em voz alta (**Liberador, 15:16 e 25:13–25:28**, e telas de credenciais da Full Funnel/Chatwoot no 261); o vídeo do 259 mostra o histórico com **nomes de alunas**, desfocar.
