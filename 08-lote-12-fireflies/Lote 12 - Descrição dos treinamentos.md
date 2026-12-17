@@ -100,7 +100,7 @@
 - **251 (liberador unificado e o que o comercial não deve liberar):** a mesma regra (acompanhamento e mentoria só com a gestão) agora vale, e o liberador já existe. **Repetido em parte**; sugestão: fundir o 251 neste.
 - **102 (plataforma de bônus: aluno não aparece):** o 102 manda investigar na Full Funnel → n8n → Lovable e cita o **limite de 1.000 alunos** na lista. **Complementa**; quando entrar a API, os passos de **webhook** ficam obsoletos. Dê "Veja também".
 - **169 (erro ao enviar bônus: n8n e execuções) e 192 (troca do número de suporte):** **Complementam** (diagnóstico de erro; onde trocar o número).
-- ⚠️ **Possível conflito com o 170 (bônus de sorteio com cupom de 100% de uso único, Charles):** o 170 manda usar **cupom de 100%** no ACP 360; o 259 diz **oferta de R$ 1,00 ou 100% de desconto na Guru com estoque baixo**. A lógica é a mesma (comprar dentro do fluxo), mas o **mecanismo difere**. **Pergunta à Patrícia: vale um só, ou cada projeto usa o seu?**
+- ✅ **Conflito com o 170 (bônus de sorteio com cupom de 100% de uso único, Charles):** o 170 manda usar **cupom de 100%** no ACP 360; o 259 diz **oferta de R$ 1,00 ou 100% de desconto na Guru com estoque baixo**. A lógica é a mesma (comprar dentro do fluxo), mas o **mecanismo difere**. **Resolvido pela Patrícia: vale o 259** (oferta de R$ 1 ou 100% de desconto na Guru, estoque baixo). O **170 fica como possivelmente desatualizado** (marcar, não apagar).
 - **103 (editar o app pelo Claude Code) e 110 (créditos do Lovable):** **Complementam**; a regra "peça ao Claude para codar, não ao Lovable" está nos dois lados e **não conflita**.
 - **39 (hub de recursos e liberador de bônus):** **possivelmente desatualizado** (era do liberador por projeto). Conferir.
 - **Dado a confirmar:** código da gestão; onde fica o texto da mensagem; endereço do servidor MCP.
@@ -246,7 +246,7 @@ Cada reunião continua com **um treinamento completo** (259, 260, 261, acima) e 
 
 **Conferência dos derivados:**
 - Cada micro é **Repetido em parte** do seu completo. **Não publique os dois sem decidir:** sugiro publicar **o completo e os micros que forem úteis sozinhos**, e no completo colocar "Veja também" apontando para eles. *(decisão da Patrícia)*
-- **268** herda o **conflito com o 170** (cupom de 100% × oferta de R$ 1). Não aprovar antes de decidir.
+- **268** segue a decisão da Patrícia (vale a oferta de R$ 1 / 100% na Guru; o 170 fica desatualizado). Pode ser aprovado.
 - **263** e **264** herdam o aviso do 261: o fluxo está **incompleto**. As partes de credencial e de lote funcionaram; podem sair antes do completo.
 - **265** tem a mesma dependência do 259: o passo "aba de webhook" some quando entrar a API.
 - Nenhum micro tem **dado a confirmar** novo.
@@ -320,7 +320,7 @@ O Fireflies guarda o vídeo da reunião, mas o link é **assinado e temporário*
 ## Fechamento do lote
 - **Saíram:** 259, 260, 261.
 - **Não renderam (de propósito):** Validação e Pendências do Catálogo e Onboarding e Automação Operacional (você tirou); dailies, mentorias, monitoria, rodada de networking e reuniões de Confê com mentoras. O 2º "Liberador de Bônus Unificado" (16/12 14h17) é depuração (credencial, servidor offline); **não ensina**.
-- **Conflito aberto:** (1) **170 × 259**, cupom de 100% × oferta de R$ 1/100% na Guru no bônus de sorteio; (2) ~~30 × 261~~ resolvido: webhook → API é a direção; o 30 vira "possivelmente desatualizado".
+- **Conflitos:** nenhum aberto. (1) **170 × 259** resolvido: vale o 259, e o 170 fica possivelmente desatualizado; (2) ~~30 × 261~~ resolvido: webhook → API é a direção; o 30 vira "possivelmente desatualizado".
 - **Atualizações:** 259 substitui o **112**, absorve o **251**, deixa o **39** e a aba de webhook do **102** possivelmente obsoletos quando a API entrar.
 - **Dados a confirmar:** código da gestão do liberador; prefixo do cabeçalho da Full Funnel; "Data Crazy"; R$ 79/disparador; onde fica o texto da mensagem do bônus.
 - **Cuidados de edição:** não mostrar tokens, códigos de acesso nem senhas que aparecem em tela e foram ditos em voz alta (**Liberador, 15:16 e 25:13–25:28**, e telas de credenciais da Full Funnel/Chatwoot no 261); o vídeo do 259 mostra o histórico com **nomes de alunas**, desfocar.
